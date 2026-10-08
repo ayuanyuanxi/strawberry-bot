@@ -1,0 +1,1 @@
+/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/autopatrol_interfaces/rosidl_generator_cpp/autopatrol_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp

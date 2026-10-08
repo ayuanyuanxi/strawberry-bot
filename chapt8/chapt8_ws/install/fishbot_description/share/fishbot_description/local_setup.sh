@@ -1,0 +1,1 @@
+/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_description/ament_cmake_environment_hooks/local_setup.sh

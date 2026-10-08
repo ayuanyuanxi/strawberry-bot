@@ -1,0 +1,16 @@
+package.xml
+setup.cfg
+setup.py
+fishbot_application/__init__.py
+fishbot_application/get_robot_pose.py
+fishbot_application/init_robot_pose.py
+fishbot_application/nav_to_pose.py
+fishbot_application/waypoint_follower.py
+fishbot_application.egg-info/PKG-INFO
+fishbot_application.egg-info/SOURCES.txt
+fishbot_application.egg-info/dependency_links.txt
+fishbot_application.egg-info/entry_points.txt
+fishbot_application.egg-info/requires.txt
+fishbot_application.egg-info/top_level.txt
+fishbot_application.egg-info/zip-safe
+resource/fishbot_application

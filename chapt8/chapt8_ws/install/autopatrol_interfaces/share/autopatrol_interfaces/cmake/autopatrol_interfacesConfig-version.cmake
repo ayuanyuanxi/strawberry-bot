@@ -1,0 +1,1 @@
+/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/autopatrol_interfaces/ament_cmake_core/autopatrol_interfacesConfig-version.cmake

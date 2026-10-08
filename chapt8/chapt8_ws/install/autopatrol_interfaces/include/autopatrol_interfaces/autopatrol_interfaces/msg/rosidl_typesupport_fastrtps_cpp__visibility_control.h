@@ -1,0 +1,1 @@
+/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/autopatrol_interfaces/rosidl_typesupport_fastrtps_cpp/autopatrol_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h

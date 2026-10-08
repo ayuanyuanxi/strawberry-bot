@@ -1,0 +1,203 @@
+[0.021s] Invoking command in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/autopatrol_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot:/opt/ros/humble /usr/bin/cmake /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/src/autopatrol_interfaces -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces
+[0.385s] -- The C compiler identification is GNU 11.4.0
+[0.385s] -- The CXX compiler identification is GNU 11.4.0
+[0.385s] -- Detecting C compiler ABI info
+[0.385s] -- Detecting C compiler ABI info - done
+[0.385s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.385s] -- Detecting C compile features
+[0.385s] -- Detecting C compile features - done
+[0.385s] -- Detecting CXX compiler ABI info
+[0.386s] -- Detecting CXX compiler ABI info - done
+[0.386s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.386s] -- Detecting CXX compile features
+[0.386s] -- Detecting CXX compile features - done
+[0.386s] -- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.441s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.506s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.533s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.537s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.542s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.578s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.600s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.954s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[1.199s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.582s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.629s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[1.631s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[1.668s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[1.668s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.668s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[1.668s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[1.700s] -- Found PythonExtra: .so  
+[1.769s] -- Added test 'lint_cmake' to check CMake code style
+[1.779s] -- Added test 'xmllint' to check XML markup files
+[1.791s] -- Configuring done
+[1.847s] -- Generating done
+[1.873s] -- Build files have been written to: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/autopatrol_interfaces
+[1.894s] Invoked command in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/autopatrol_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot:/opt/ros/humble /usr/bin/cmake /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/src/autopatrol_interfaces -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces
+[1.894s] Invoking command in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/autopatrol_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot:/opt/ros/humble /usr/bin/cmake --build /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/autopatrol_interfaces -- -j4 -l4
+[1.986s] [  3%] [34m[1mGenerating C code for ROS interfaces[0m
+[2.000s] [  6%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[2.040s] [  6%] Built target ament_cmake_python_symlink_autopatrol_interfaces
+[2.274s] running egg_info
+[2.275s] creating autopatrol_interfaces.egg-info
+[2.275s] writing autopatrol_interfaces.egg-info/PKG-INFO
+[2.275s] writing dependency_links to autopatrol_interfaces.egg-info/dependency_links.txt
+[2.276s] writing top-level names to autopatrol_interfaces.egg-info/top_level.txt
+[2.276s] writing manifest file 'autopatrol_interfaces.egg-info/SOURCES.txt'
+[2.277s] reading manifest file 'autopatrol_interfaces.egg-info/SOURCES.txt'
+[2.277s] writing manifest file 'autopatrol_interfaces.egg-info/SOURCES.txt'
+[2.339s] [  6%] Built target ament_cmake_python_build_autopatrol_interfaces_egg
+[2.391s] [  9%] [32mBuilding C object CMakeFiles/autopatrol_interfaces__rosidl_generator_c.dir/rosidl_generator_c/autopatrol_interfaces/srv/detail/speach_text__functions.c.o[0m
+[2.409s] [  9%] Built target autopatrol_interfaces__cpp
+[2.428s] [ 12%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[2.430s] [ 16%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[2.444s] [ 19%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[2.495s] [ 22%] [32m[1mLinking C shared library libautopatrol_interfaces__rosidl_generator_c.so[0m
+[2.545s] [ 22%] Built target autopatrol_interfaces__rosidl_generator_c
+[2.553s] [ 25%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[2.820s] [ 29%] [32mBuilding CXX object CMakeFiles/autopatrol_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/autopatrol_interfaces/srv/detail/speach_text__type_support.cpp.o[0m
+[2.857s] [ 32%] [32mBuilding CXX object CMakeFiles/autopatrol_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/autopatrol_interfaces/srv/detail/speach_text__type_support_c.cpp.o[0m
+[2.906s] [ 35%] [32mBuilding CXX object CMakeFiles/autopatrol_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/autopatrol_interfaces/srv/speach_text__type_support.cpp.o[0m
+[2.926s] [ 38%] [32mBuilding CXX object CMakeFiles/autopatrol_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/autopatrol_interfaces/srv/detail/dds_fastrtps/speach_text__type_support.cpp.o[0m
+[3.126s] [ 41%] [32m[1mLinking CXX shared library libautopatrol_interfaces__rosidl_typesupport_cpp.so[0m
+[3.135s] [ 45%] [32m[1mLinking CXX shared library libautopatrol_interfaces__rosidl_typesupport_introspection_cpp.so[0m
+[3.191s] [ 45%] Built target autopatrol_interfaces__rosidl_typesupport_cpp
+[3.222s] [ 48%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[3.270s] [ 51%] [32m[1mLinking CXX shared library libautopatrol_interfaces__rosidl_typesupport_fastrtps_c.so[0m
+[3.304s] [ 51%] Built target autopatrol_interfaces__rosidl_typesupport_introspection_cpp
+[3.329s] [ 54%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[3.465s] [ 54%] Built target autopatrol_interfaces__rosidl_typesupport_fastrtps_c
+[3.616s] [ 58%] [32m[1mLinking CXX shared library libautopatrol_interfaces__rosidl_typesupport_fastrtps_cpp.so[0m
+[3.679s] [ 61%] [32mBuilding C object CMakeFiles/autopatrol_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/autopatrol_interfaces/srv/detail/speach_text__type_support.c.o[0m
+[3.714s] [ 64%] [32mBuilding CXX object CMakeFiles/autopatrol_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/autopatrol_interfaces/srv/speach_text__type_support.cpp.o[0m
+[3.761s] [ 67%] [32m[1mLinking CXX shared library libautopatrol_interfaces__rosidl_typesupport_c.so[0m
+[3.763s] [ 70%] [32m[1mLinking C shared library libautopatrol_interfaces__rosidl_typesupport_introspection_c.so[0m
+[3.778s] [ 70%] Built target autopatrol_interfaces__rosidl_typesupport_fastrtps_cpp
+[3.827s] [ 70%] Built target autopatrol_interfaces__rosidl_typesupport_c
+[3.851s] [ 70%] Built target autopatrol_interfaces__rosidl_typesupport_introspection_c
+[3.911s] [ 70%] Built target autopatrol_interfaces
+[3.958s] [ 74%] [34m[1mGenerating Python code for ROS interfaces[0m
+[4.309s] [ 74%] Built target autopatrol_interfaces__py
+[4.346s] [ 77%] [32mBuilding C object CMakeFiles/autopatrol_interfaces__rosidl_generator_py.dir/rosidl_generator_py/autopatrol_interfaces/srv/_speach_text_s.c.o[0m
+[4.422s] [ 80%] [32m[1mLinking C shared library rosidl_generator_py/autopatrol_interfaces/libautopatrol_interfaces__rosidl_generator_py.so[0m
+[4.477s] [ 80%] Built target autopatrol_interfaces__rosidl_generator_py
+[4.519s] [ 83%] [32mBuilding C object CMakeFiles/autopatrol_interfaces__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/autopatrol_interfaces/_autopatrol_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[4.529s] [ 87%] [32mBuilding C object CMakeFiles/autopatrol_interfaces__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/autopatrol_interfaces/_autopatrol_interfaces_s.ep.rosidl_typesupport_c.c.o[0m
+[4.529s] [ 90%] [32mBuilding C object CMakeFiles/autopatrol_interfaces__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/autopatrol_interfaces/_autopatrol_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[4.623s] [ 93%] [32m[1mLinking C shared library rosidl_generator_py/autopatrol_interfaces/autopatrol_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[4.641s] [ 96%] [32m[1mLinking C shared library rosidl_generator_py/autopatrol_interfaces/autopatrol_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[4.656s] [100%] [32m[1mLinking C shared library rosidl_generator_py/autopatrol_interfaces/autopatrol_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[4.666s] [100%] Built target autopatrol_interfaces__rosidl_typesupport_c__pyext
+[4.691s] [100%] Built target autopatrol_interfaces__rosidl_typesupport_introspection_c__pyext
+[4.703s] [100%] Built target autopatrol_interfaces__rosidl_typesupport_fastrtps_c__pyext
+[4.736s] Invoked command in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/autopatrol_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot:/opt/ros/humble /usr/bin/cmake --build /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/autopatrol_interfaces -- -j4 -l4
+[4.741s] Invoking command in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/autopatrol_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot:/opt/ros/humble /usr/bin/cmake --install /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/autopatrol_interfaces
+[4.747s] -- Install configuration: ""
+[4.748s] -- Execute custom install script
+[4.750s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/ament_index/resource_index/rosidl_interfaces/autopatrol_interfaces
+[4.761s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/include/autopatrol_interfaces/autopatrol_interfaces/msg/rosidl_generator_c__visibility_control.h
+[4.770s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/include/autopatrol_interfaces/autopatrol_interfaces/srv/detail/speach_text__functions.h
+[4.776s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/include/autopatrol_interfaces/autopatrol_interfaces/srv/detail/speach_text__struct.h
+[4.785s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/include/autopatrol_interfaces/autopatrol_interfaces/srv/detail/speach_text__type_support.h
+[4.794s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/include/autopatrol_interfaces/autopatrol_interfaces/srv/speach_text.h
+[4.800s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/environment/library_path.sh
+[4.805s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/environment/library_path.dsv
+[4.813s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/include/autopatrol_interfaces/autopatrol_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[4.819s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/include/autopatrol_interfaces/autopatrol_interfaces/srv/detail/speach_text__rosidl_typesupport_fastrtps_c.h
+[4.826s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/include/autopatrol_interfaces/autopatrol_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[4.832s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/include/autopatrol_interfaces/autopatrol_interfaces/srv/detail/speach_text__rosidl_typesupport_introspection_c.h
+[4.839s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/include/autopatrol_interfaces/autopatrol_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+[4.846s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/include/autopatrol_interfaces/autopatrol_interfaces/srv/detail/speach_text__builder.hpp
+[4.858s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/include/autopatrol_interfaces/autopatrol_interfaces/srv/detail/speach_text__struct.hpp
+[4.859s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/include/autopatrol_interfaces/autopatrol_interfaces/srv/detail/speach_text__traits.hpp
+[4.865s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/include/autopatrol_interfaces/autopatrol_interfaces/srv/detail/speach_text__type_support.hpp
+[4.871s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/include/autopatrol_interfaces/autopatrol_interfaces/srv/speach_text.hpp
+[4.877s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/include/autopatrol_interfaces/autopatrol_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[4.883s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/include/autopatrol_interfaces/autopatrol_interfaces/srv/detail/speach_text__rosidl_typesupport_fastrtps_cpp.hpp
+[4.889s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/include/autopatrol_interfaces/autopatrol_interfaces/srv/detail/speach_text__rosidl_typesupport_introspection_cpp.hpp
+[4.895s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/environment/pythonpath.sh
+[4.901s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/environment/pythonpath.dsv
+[4.908s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/local/lib/python3.10/dist-packages/autopatrol_interfaces-0.0.0-py3.10.egg-info/PKG-INFO
+[4.920s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/local/lib/python3.10/dist-packages/autopatrol_interfaces-0.0.0-py3.10.egg-info/SOURCES.txt
+[4.928s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/local/lib/python3.10/dist-packages/autopatrol_interfaces-0.0.0-py3.10.egg-info/dependency_links.txt
+[4.934s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/local/lib/python3.10/dist-packages/autopatrol_interfaces-0.0.0-py3.10.egg-info/top_level.txt
+[4.942s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/local/lib/python3.10/dist-packages/autopatrol_interfaces/__init__.py
+[4.961s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/local/lib/python3.10/dist-packages/autopatrol_interfaces/_autopatrol_interfaces_s.ep.rosidl_typesupport_c.c
+[4.963s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/local/lib/python3.10/dist-packages/autopatrol_interfaces/_autopatrol_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+[4.969s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/local/lib/python3.10/dist-packages/autopatrol_interfaces/_autopatrol_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+[4.976s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/local/lib/python3.10/dist-packages/autopatrol_interfaces/autopatrol_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[4.982s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/local/lib/python3.10/dist-packages/autopatrol_interfaces/autopatrol_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[4.993s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/local/lib/python3.10/dist-packages/autopatrol_interfaces/autopatrol_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[4.999s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/local/lib/python3.10/dist-packages/autopatrol_interfaces/libautopatrol_interfaces__rosidl_generator_py.so
+[5.006s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/local/lib/python3.10/dist-packages/autopatrol_interfaces/srv/__init__.py
+[5.036s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/local/lib/python3.10/dist-packages/autopatrol_interfaces/srv/_speach_text.py
+[5.036s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/local/lib/python3.10/dist-packages/autopatrol_interfaces/srv/_speach_text_s.c
+[5.036s] -- Up-to-date symlink: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/local/lib/python3.10/dist-packages/autopatrol_interfaces/autopatrol_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[5.036s] -- Up-to-date symlink: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/local/lib/python3.10/dist-packages/autopatrol_interfaces/autopatrol_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[5.036s] -- Up-to-date symlink: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/local/lib/python3.10/dist-packages/autopatrol_interfaces/autopatrol_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[5.036s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/srv/SpeachText.idl
+[5.036s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/srv/SpeachText.srv
+[5.039s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/srv/SpeachText_Request.msg
+[5.046s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/srv/SpeachText_Response.msg
+[5.056s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/ament_index/resource_index/package_run_dependencies/autopatrol_interfaces
+[5.070s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/ament_index/resource_index/parent_prefix_path/autopatrol_interfaces
+[5.071s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/environment/ament_prefix_path.sh
+[5.077s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/environment/ament_prefix_path.dsv
+[5.085s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/environment/path.sh
+[5.091s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/environment/path.dsv
+[5.102s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/local_setup.bash
+[5.109s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/local_setup.sh
+[5.116s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/local_setup.zsh
+[5.123s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/local_setup.dsv
+[5.131s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/package.dsv
+[5.148s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/ament_index/resource_index/packages/autopatrol_interfaces
+[5.152s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/cmake/rosidl_cmake-extras.cmake
+[5.160s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+[5.169s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+[5.183s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+[5.190s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[5.199s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+[5.207s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[5.216s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/cmake/autopatrol_interfacesConfig.cmake
+[5.223s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/cmake/autopatrol_interfacesConfig-version.cmake
+[5.230s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/package.xml
+[5.237s] -- Installing: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/lib/libautopatrol_interfaces__rosidl_generator_c.so
+[5.238s] -- Set runtime path of "/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/lib/libautopatrol_interfaces__rosidl_generator_c.so" to ""
+[5.238s] -- Installing: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/lib/libautopatrol_interfaces__rosidl_typesupport_fastrtps_c.so
+[5.239s] -- Set runtime path of "/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/lib/libautopatrol_interfaces__rosidl_typesupport_fastrtps_c.so" to ""
+[5.240s] -- Installing: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/lib/libautopatrol_interfaces__rosidl_typesupport_introspection_c.so
+[5.240s] -- Set runtime path of "/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/lib/libautopatrol_interfaces__rosidl_typesupport_introspection_c.so" to ""
+[5.240s] -- Installing: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/lib/libautopatrol_interfaces__rosidl_typesupport_c.so
+[5.244s] -- Set runtime path of "/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/lib/libautopatrol_interfaces__rosidl_typesupport_c.so" to ""
+[5.244s] -- Installing: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/lib/libautopatrol_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[5.250s] -- Set runtime path of "/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/lib/libautopatrol_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""
+[5.250s] -- Installing: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/lib/libautopatrol_interfaces__rosidl_typesupport_introspection_cpp.so
+[5.251s] -- Set runtime path of "/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/lib/libautopatrol_interfaces__rosidl_typesupport_introspection_cpp.so" to ""
+[5.251s] -- Installing: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/lib/libautopatrol_interfaces__rosidl_typesupport_cpp.so
+[5.251s] -- Set runtime path of "/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/lib/libautopatrol_interfaces__rosidl_typesupport_cpp.so" to ""
+[5.290s] Listing '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/local/lib/python3.10/dist-packages/autopatrol_interfaces'...
+[5.290s] Compiling '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/local/lib/python3.10/dist-packages/autopatrol_interfaces/__init__.py'...
+[5.291s] Listing '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/local/lib/python3.10/dist-packages/autopatrol_interfaces/srv'...
+[5.291s] Compiling '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/local/lib/python3.10/dist-packages/autopatrol_interfaces/srv/__init__.py'...
+[5.291s] Compiling '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/local/lib/python3.10/dist-packages/autopatrol_interfaces/srv/_speach_text.py'...
+[5.297s] -- Installing: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/lib/libautopatrol_interfaces__rosidl_generator_py.so
+[5.297s] -- Set runtime path of "/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/lib/libautopatrol_interfaces__rosidl_generator_py.so" to ""
+[5.297s] -- Installing: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/cmake/export_autopatrol_interfaces__rosidl_generator_cExport.cmake
+[5.298s] -- Installing: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/cmake/export_autopatrol_interfaces__rosidl_generator_cExport-noconfig.cmake
+[5.298s] -- Installing: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/cmake/export_autopatrol_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+[5.298s] -- Installing: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/cmake/export_autopatrol_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[5.298s] -- Installing: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/cmake/autopatrol_interfaces__rosidl_typesupport_introspection_cExport.cmake
+[5.312s] -- Installing: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/cmake/autopatrol_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[5.312s] -- Installing: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/cmake/autopatrol_interfaces__rosidl_typesupport_cExport.cmake
+[5.312s] -- Installing: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/cmake/autopatrol_interfaces__rosidl_typesupport_cExport-noconfig.cmake
+[5.312s] -- Installing: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/cmake/export_autopatrol_interfaces__rosidl_generator_cppExport.cmake
+[5.313s] -- Installing: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/cmake/export_autopatrol_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+[5.313s] -- Installing: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/cmake/export_autopatrol_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[5.313s] -- Installing: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/cmake/autopatrol_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+[5.313s] -- Installing: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/cmake/autopatrol_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[5.313s] -- Installing: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/cmake/autopatrol_interfaces__rosidl_typesupport_cppExport.cmake
+[5.313s] -- Installing: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/cmake/autopatrol_interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+[5.313s] -- Installing: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/cmake/export_autopatrol_interfaces__rosidl_generator_pyExport.cmake
+[5.313s] -- Installing: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/cmake/export_autopatrol_interfaces__rosidl_generator_pyExport-noconfig.cmake
+[5.314s] Invoked command in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/autopatrol_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot:/opt/ros/humble /usr/bin/cmake --install /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/autopatrol_interfaces

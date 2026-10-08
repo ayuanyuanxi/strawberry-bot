@@ -1,0 +1,10 @@
+/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_application_cpp/CMakeFiles/uninstall.dir
+/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_application_cpp/CMakeFiles/fishbot_application_cpp_uninstall.dir
+/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_application_cpp/CMakeFiles/nav2pose.dir
+/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_application_cpp/CMakeFiles/test.dir
+/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_application_cpp/CMakeFiles/edit_cache.dir
+/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_application_cpp/CMakeFiles/rebuild_cache.dir
+/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_application_cpp/CMakeFiles/list_install_components.dir
+/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_application_cpp/CMakeFiles/install.dir
+/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_application_cpp/CMakeFiles/install/local.dir
+/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_application_cpp/CMakeFiles/install/strip.dir

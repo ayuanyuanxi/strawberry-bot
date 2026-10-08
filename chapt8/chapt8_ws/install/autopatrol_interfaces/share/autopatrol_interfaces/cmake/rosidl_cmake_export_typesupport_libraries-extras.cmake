@@ -1,0 +1,1 @@
+/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/autopatrol_interfaces/rosidl_cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake

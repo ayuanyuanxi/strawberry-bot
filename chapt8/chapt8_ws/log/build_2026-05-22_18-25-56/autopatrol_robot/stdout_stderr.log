@@ -1,0 +1,27 @@
+running develop
+running egg_info
+creating autopatrol_robot.egg-info
+writing autopatrol_robot.egg-info/PKG-INFO
+writing dependency_links to autopatrol_robot.egg-info/dependency_links.txt
+writing entry points to autopatrol_robot.egg-info/entry_points.txt
+writing requirements to autopatrol_robot.egg-info/requires.txt
+writing top-level names to autopatrol_robot.egg-info/top_level.txt
+writing manifest file 'autopatrol_robot.egg-info/SOURCES.txt'
+reading manifest file 'autopatrol_robot.egg-info/SOURCES.txt'
+writing manifest file 'autopatrol_robot.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot/lib/python3.10/site-packages/autopatrol-robot.egg-link (link to .)
+Installing patrol_node script to /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot/lib/autopatrol_robot
+Installing speaker script to /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot/lib/autopatrol_robot
+
+Installed /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/autopatrol_robot
+running symlink_data
+creating /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot/share/ament_index
+creating /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot/share/ament_index/resource_index
+creating /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot/share/ament_index/resource_index/packages
+symbolically linking /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/autopatrol_robot/resource/autopatrol_robot -> /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot/share/ament_index/resource_index/packages
+symbolically linking /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/autopatrol_robot/package.xml -> /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot/share/autopatrol_robot
+creating /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot/share/autopatrol_robot/config
+symbolically linking /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/autopatrol_robot/config/patrol_config.yaml -> /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot/share/autopatrol_robot/config
+creating /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot/share/autopatrol_robot/launch
+symbolically linking /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/autopatrol_robot/launch/autopatrol.launch.py -> /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot/share/autopatrol_robot/launch

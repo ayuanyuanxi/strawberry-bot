@@ -1,0 +1,24 @@
+[0.701s] Invoking command in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_application': PYTHONPATH=/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_application/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_application/build --no-deps symlink_data
+[0.931s] running develop
+[1.047s] running egg_info
+[1.047s] creating fishbot_application.egg-info
+[1.047s] writing fishbot_application.egg-info/PKG-INFO
+[1.047s] writing dependency_links to fishbot_application.egg-info/dependency_links.txt
+[1.047s] writing entry points to fishbot_application.egg-info/entry_points.txt
+[1.047s] writing requirements to fishbot_application.egg-info/requires.txt
+[1.047s] writing top-level names to fishbot_application.egg-info/top_level.txt
+[1.047s] writing manifest file 'fishbot_application.egg-info/SOURCES.txt'
+[1.047s] reading manifest file 'fishbot_application.egg-info/SOURCES.txt'
+[1.047s] writing manifest file 'fishbot_application.egg-info/SOURCES.txt'
+[1.048s] running build_ext
+[1.048s] Creating /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application/lib/python3.10/site-packages/fishbot-application.egg-link (link to .)
+[1.049s] Installing init_robot_pose script to /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application/lib/fishbot_application
+[1.049s] 
+[1.049s] Installed /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_application
+[1.049s] running symlink_data
+[1.049s] creating /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application/share/ament_index
+[1.050s] creating /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application/share/ament_index/resource_index
+[1.050s] creating /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application/share/ament_index/resource_index/packages
+[1.050s] symbolically linking /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_application/resource/fishbot_application -> /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application/share/ament_index/resource_index/packages
+[1.050s] symbolically linking /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_application/package.xml -> /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application/share/fishbot_application
+[1.077s] Invoked command in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_application' returned '0': PYTHONPATH=/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_application/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_application/build --no-deps symlink_data

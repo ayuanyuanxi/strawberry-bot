@@ -1,0 +1,16 @@
+package.xml
+setup.cfg
+setup.py
+autopatrol_robot/__init__.py
+autopatrol_robot/patrol_node.py
+autopatrol_robot/speaker.py
+autopatrol_robot.egg-info/PKG-INFO
+autopatrol_robot.egg-info/SOURCES.txt
+autopatrol_robot.egg-info/dependency_links.txt
+autopatrol_robot.egg-info/entry_points.txt
+autopatrol_robot.egg-info/requires.txt
+autopatrol_robot.egg-info/top_level.txt
+autopatrol_robot.egg-info/zip-safe
+config/patrol_config.yaml
+launch/autopatrol.launch.py
+resource/autopatrol_robot

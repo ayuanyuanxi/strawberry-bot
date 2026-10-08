@@ -1,0 +1,615 @@
+[0.072s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install']
+[0.072s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=4, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x72bc68754820>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x72bc68851c30>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x72bc68851c30>>)
+[0.164s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.164s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.164s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.164s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.164s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.164s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.164s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/autopatrol_interfaces) by extensions ['ignore', 'ignore_ament_install']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/autopatrol_interfaces) by extension 'ignore'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/autopatrol_interfaces) by extension 'ignore_ament_install'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/autopatrol_interfaces) by extensions ['colcon_pkg']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/autopatrol_interfaces) by extension 'colcon_pkg'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/autopatrol_interfaces) by extensions ['colcon_meta']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/autopatrol_interfaces) by extension 'colcon_meta'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/autopatrol_interfaces) by extensions ['ros']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/autopatrol_interfaces) by extension 'ros'
+[0.176s] DEBUG:colcon.colcon_core.package_identification:Package 'src/autopatrol_interfaces' with type 'ros.ament_cmake' and name 'autopatrol_interfaces'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/autopatrol_robot) by extensions ['ignore', 'ignore_ament_install']
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/autopatrol_robot) by extension 'ignore'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/autopatrol_robot) by extension 'ignore_ament_install'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/autopatrol_robot) by extensions ['colcon_pkg']
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/autopatrol_robot) by extension 'colcon_pkg'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/autopatrol_robot) by extensions ['colcon_meta']
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/autopatrol_robot) by extension 'colcon_meta'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/autopatrol_robot) by extensions ['ros']
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/autopatrol_robot) by extension 'ros'
+[0.176s] DEBUG:colcon.colcon_core.package_identification:Package 'src/autopatrol_robot' with type 'ros.ament_python' and name 'autopatrol_robot'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_application) by extensions ['ignore', 'ignore_ament_install']
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_application) by extension 'ignore'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_application) by extension 'ignore_ament_install'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_application) by extensions ['colcon_pkg']
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_application) by extension 'colcon_pkg'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_application) by extensions ['colcon_meta']
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_application) by extension 'colcon_meta'
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_application) by extensions ['ros']
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_application) by extension 'ros'
+[0.177s] DEBUG:colcon.colcon_core.package_identification:Package 'src/fishbot_application' with type 'ros.ament_python' and name 'fishbot_application'
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_application_cpp) by extensions ['ignore', 'ignore_ament_install']
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_application_cpp) by extension 'ignore'
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_application_cpp) by extension 'ignore_ament_install'
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_application_cpp) by extensions ['colcon_pkg']
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_application_cpp) by extension 'colcon_pkg'
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_application_cpp) by extensions ['colcon_meta']
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_application_cpp) by extension 'colcon_meta'
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_application_cpp) by extensions ['ros']
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_application_cpp) by extension 'ros'
+[0.177s] DEBUG:colcon.colcon_core.package_identification:Package 'src/fishbot_application_cpp' with type 'ros.ament_cmake' and name 'fishbot_application_cpp'
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_description) by extensions ['ignore', 'ignore_ament_install']
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_description) by extension 'ignore'
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_description) by extension 'ignore_ament_install'
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_description) by extensions ['colcon_pkg']
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_description) by extension 'colcon_pkg'
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_description) by extensions ['colcon_meta']
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_description) by extension 'colcon_meta'
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_description) by extensions ['ros']
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_description) by extension 'ros'
+[0.178s] DEBUG:colcon.colcon_core.package_identification:Package 'src/fishbot_description' with type 'ros.ament_cmake' and name 'fishbot_description'
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_navigation2) by extensions ['ignore', 'ignore_ament_install']
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_navigation2) by extension 'ignore'
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_navigation2) by extension 'ignore_ament_install'
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_navigation2) by extensions ['colcon_pkg']
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_navigation2) by extension 'colcon_pkg'
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_navigation2) by extensions ['colcon_meta']
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_navigation2) by extension 'colcon_meta'
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_navigation2) by extensions ['ros']
+[0.178s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_navigation2) by extension 'ros'
+[0.179s] DEBUG:colcon.colcon_core.package_identification:Package 'src/fishbot_navigation2' with type 'ros.ament_cmake' and name 'fishbot_navigation2'
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(src/nav2_custom_controller) by extensions ['ignore', 'ignore_ament_install']
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(src/nav2_custom_controller) by extension 'ignore'
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(src/nav2_custom_controller) by extension 'ignore_ament_install'
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(src/nav2_custom_controller) by extensions ['colcon_pkg']
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(src/nav2_custom_controller) by extension 'colcon_pkg'
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(src/nav2_custom_controller) by extensions ['colcon_meta']
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(src/nav2_custom_controller) by extension 'colcon_meta'
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(src/nav2_custom_controller) by extensions ['ros']
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(src/nav2_custom_controller) by extension 'ros'
+[0.179s] DEBUG:colcon.colcon_core.package_identification:Package 'src/nav2_custom_controller' with type 'ros.ament_cmake' and name 'nav2_custom_controller'
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(src/nav2_custom_planner) by extensions ['ignore', 'ignore_ament_install']
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(src/nav2_custom_planner) by extension 'ignore'
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(src/nav2_custom_planner) by extension 'ignore_ament_install'
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(src/nav2_custom_planner) by extensions ['colcon_pkg']
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(src/nav2_custom_planner) by extension 'colcon_pkg'
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(src/nav2_custom_planner) by extensions ['colcon_meta']
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(src/nav2_custom_planner) by extension 'colcon_meta'
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(src/nav2_custom_planner) by extensions ['ros']
+[0.179s] Level 1:colcon.colcon_core.package_identification:_identify(src/nav2_custom_planner) by extension 'ros'
+[0.180s] DEBUG:colcon.colcon_core.package_identification:Package 'src/nav2_custom_planner' with type 'ros.ament_cmake' and name 'nav2_custom_planner'
+[0.180s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.180s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.180s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.180s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.180s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.195s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.195s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.203s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_planner' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.203s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.203s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_navigation2' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.203s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.203s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application_cpp' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.203s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.203s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.203s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.203s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_planner' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.203s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.203s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_navigation2' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.203s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.203s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application_cpp' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.203s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.204s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 0 installed packages in /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install
+[0.204s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 370 installed packages in /opt/ros/humble
+[0.205s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.235s] Level 5:colcon.colcon_core.verb:set package 'autopatrol_interfaces' build argument 'cmake_args' from command line to 'None'
+[0.235s] Level 5:colcon.colcon_core.verb:set package 'autopatrol_interfaces' build argument 'cmake_target' from command line to 'None'
+[0.235s] Level 5:colcon.colcon_core.verb:set package 'autopatrol_interfaces' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.235s] Level 5:colcon.colcon_core.verb:set package 'autopatrol_interfaces' build argument 'cmake_clean_cache' from command line to 'False'
+[0.235s] Level 5:colcon.colcon_core.verb:set package 'autopatrol_interfaces' build argument 'cmake_clean_first' from command line to 'False'
+[0.235s] Level 5:colcon.colcon_core.verb:set package 'autopatrol_interfaces' build argument 'cmake_force_configure' from command line to 'False'
+[0.235s] Level 5:colcon.colcon_core.verb:set package 'autopatrol_interfaces' build argument 'ament_cmake_args' from command line to 'None'
+[0.235s] Level 5:colcon.colcon_core.verb:set package 'autopatrol_interfaces' build argument 'catkin_cmake_args' from command line to 'None'
+[0.235s] Level 5:colcon.colcon_core.verb:set package 'autopatrol_interfaces' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.235s] DEBUG:colcon.colcon_core.verb:Building package 'autopatrol_interfaces' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/autopatrol_interfaces', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces', 'merge_install': False, 'path': '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/src/autopatrol_interfaces', 'symlink_install': True, 'test_result_base': None}
+[0.235s] Level 5:colcon.colcon_core.verb:set package 'autopatrol_robot' build argument 'cmake_args' from command line to 'None'
+[0.235s] Level 5:colcon.colcon_core.verb:set package 'autopatrol_robot' build argument 'cmake_target' from command line to 'None'
+[0.235s] Level 5:colcon.colcon_core.verb:set package 'autopatrol_robot' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.235s] Level 5:colcon.colcon_core.verb:set package 'autopatrol_robot' build argument 'cmake_clean_cache' from command line to 'False'
+[0.235s] Level 5:colcon.colcon_core.verb:set package 'autopatrol_robot' build argument 'cmake_clean_first' from command line to 'False'
+[0.235s] Level 5:colcon.colcon_core.verb:set package 'autopatrol_robot' build argument 'cmake_force_configure' from command line to 'False'
+[0.236s] Level 5:colcon.colcon_core.verb:set package 'autopatrol_robot' build argument 'ament_cmake_args' from command line to 'None'
+[0.236s] Level 5:colcon.colcon_core.verb:set package 'autopatrol_robot' build argument 'catkin_cmake_args' from command line to 'None'
+[0.236s] Level 5:colcon.colcon_core.verb:set package 'autopatrol_robot' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.236s] DEBUG:colcon.colcon_core.verb:Building package 'autopatrol_robot' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/autopatrol_robot', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot', 'merge_install': False, 'path': '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/src/autopatrol_robot', 'symlink_install': True, 'test_result_base': None}
+[0.236s] Level 5:colcon.colcon_core.verb:set package 'fishbot_application' build argument 'cmake_args' from command line to 'None'
+[0.236s] Level 5:colcon.colcon_core.verb:set package 'fishbot_application' build argument 'cmake_target' from command line to 'None'
+[0.236s] Level 5:colcon.colcon_core.verb:set package 'fishbot_application' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.236s] Level 5:colcon.colcon_core.verb:set package 'fishbot_application' build argument 'cmake_clean_cache' from command line to 'False'
+[0.236s] Level 5:colcon.colcon_core.verb:set package 'fishbot_application' build argument 'cmake_clean_first' from command line to 'False'
+[0.236s] Level 5:colcon.colcon_core.verb:set package 'fishbot_application' build argument 'cmake_force_configure' from command line to 'False'
+[0.236s] Level 5:colcon.colcon_core.verb:set package 'fishbot_application' build argument 'ament_cmake_args' from command line to 'None'
+[0.236s] Level 5:colcon.colcon_core.verb:set package 'fishbot_application' build argument 'catkin_cmake_args' from command line to 'None'
+[0.236s] Level 5:colcon.colcon_core.verb:set package 'fishbot_application' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.236s] DEBUG:colcon.colcon_core.verb:Building package 'fishbot_application' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_application', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application', 'merge_install': False, 'path': '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/src/fishbot_application', 'symlink_install': True, 'test_result_base': None}
+[0.236s] Level 5:colcon.colcon_core.verb:set package 'fishbot_application_cpp' build argument 'cmake_args' from command line to 'None'
+[0.236s] Level 5:colcon.colcon_core.verb:set package 'fishbot_application_cpp' build argument 'cmake_target' from command line to 'None'
+[0.236s] Level 5:colcon.colcon_core.verb:set package 'fishbot_application_cpp' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.236s] Level 5:colcon.colcon_core.verb:set package 'fishbot_application_cpp' build argument 'cmake_clean_cache' from command line to 'False'
+[0.236s] Level 5:colcon.colcon_core.verb:set package 'fishbot_application_cpp' build argument 'cmake_clean_first' from command line to 'False'
+[0.236s] Level 5:colcon.colcon_core.verb:set package 'fishbot_application_cpp' build argument 'cmake_force_configure' from command line to 'False'
+[0.236s] Level 5:colcon.colcon_core.verb:set package 'fishbot_application_cpp' build argument 'ament_cmake_args' from command line to 'None'
+[0.236s] Level 5:colcon.colcon_core.verb:set package 'fishbot_application_cpp' build argument 'catkin_cmake_args' from command line to 'None'
+[0.236s] Level 5:colcon.colcon_core.verb:set package 'fishbot_application_cpp' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.236s] DEBUG:colcon.colcon_core.verb:Building package 'fishbot_application_cpp' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_application_cpp', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application_cpp', 'merge_install': False, 'path': '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/src/fishbot_application_cpp', 'symlink_install': True, 'test_result_base': None}
+[0.236s] Level 5:colcon.colcon_core.verb:set package 'fishbot_description' build argument 'cmake_args' from command line to 'None'
+[0.236s] Level 5:colcon.colcon_core.verb:set package 'fishbot_description' build argument 'cmake_target' from command line to 'None'
+[0.236s] Level 5:colcon.colcon_core.verb:set package 'fishbot_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.236s] Level 5:colcon.colcon_core.verb:set package 'fishbot_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.236s] Level 5:colcon.colcon_core.verb:set package 'fishbot_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.237s] Level 5:colcon.colcon_core.verb:set package 'fishbot_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.237s] Level 5:colcon.colcon_core.verb:set package 'fishbot_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.237s] Level 5:colcon.colcon_core.verb:set package 'fishbot_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.237s] Level 5:colcon.colcon_core.verb:set package 'fishbot_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.237s] DEBUG:colcon.colcon_core.verb:Building package 'fishbot_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description', 'merge_install': False, 'path': '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/src/fishbot_description', 'symlink_install': True, 'test_result_base': None}
+[0.237s] Level 5:colcon.colcon_core.verb:set package 'fishbot_navigation2' build argument 'cmake_args' from command line to 'None'
+[0.237s] Level 5:colcon.colcon_core.verb:set package 'fishbot_navigation2' build argument 'cmake_target' from command line to 'None'
+[0.237s] Level 5:colcon.colcon_core.verb:set package 'fishbot_navigation2' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.237s] Level 5:colcon.colcon_core.verb:set package 'fishbot_navigation2' build argument 'cmake_clean_cache' from command line to 'False'
+[0.237s] Level 5:colcon.colcon_core.verb:set package 'fishbot_navigation2' build argument 'cmake_clean_first' from command line to 'False'
+[0.237s] Level 5:colcon.colcon_core.verb:set package 'fishbot_navigation2' build argument 'cmake_force_configure' from command line to 'False'
+[0.237s] Level 5:colcon.colcon_core.verb:set package 'fishbot_navigation2' build argument 'ament_cmake_args' from command line to 'None'
+[0.237s] Level 5:colcon.colcon_core.verb:set package 'fishbot_navigation2' build argument 'catkin_cmake_args' from command line to 'None'
+[0.237s] Level 5:colcon.colcon_core.verb:set package 'fishbot_navigation2' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.237s] DEBUG:colcon.colcon_core.verb:Building package 'fishbot_navigation2' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_navigation2', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_navigation2', 'merge_install': False, 'path': '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/src/fishbot_navigation2', 'symlink_install': True, 'test_result_base': None}
+[0.237s] Level 5:colcon.colcon_core.verb:set package 'nav2_custom_controller' build argument 'cmake_args' from command line to 'None'
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'nav2_custom_controller' build argument 'cmake_target' from command line to 'None'
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'nav2_custom_controller' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'nav2_custom_controller' build argument 'cmake_clean_cache' from command line to 'False'
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'nav2_custom_controller' build argument 'cmake_clean_first' from command line to 'False'
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'nav2_custom_controller' build argument 'cmake_force_configure' from command line to 'False'
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'nav2_custom_controller' build argument 'ament_cmake_args' from command line to 'None'
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'nav2_custom_controller' build argument 'catkin_cmake_args' from command line to 'None'
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'nav2_custom_controller' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.238s] DEBUG:colcon.colcon_core.verb:Building package 'nav2_custom_controller' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/nav2_custom_controller', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller', 'merge_install': False, 'path': '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/src/nav2_custom_controller', 'symlink_install': True, 'test_result_base': None}
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'nav2_custom_planner' build argument 'cmake_args' from command line to 'None'
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'nav2_custom_planner' build argument 'cmake_target' from command line to 'None'
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'nav2_custom_planner' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'nav2_custom_planner' build argument 'cmake_clean_cache' from command line to 'False'
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'nav2_custom_planner' build argument 'cmake_clean_first' from command line to 'False'
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'nav2_custom_planner' build argument 'cmake_force_configure' from command line to 'False'
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'nav2_custom_planner' build argument 'ament_cmake_args' from command line to 'None'
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'nav2_custom_planner' build argument 'catkin_cmake_args' from command line to 'None'
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'nav2_custom_planner' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.238s] DEBUG:colcon.colcon_core.verb:Building package 'nav2_custom_planner' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/nav2_custom_planner', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_planner', 'merge_install': False, 'path': '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/src/nav2_custom_planner', 'symlink_install': True, 'test_result_base': None}
+[0.238s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.240s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.240s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/src/autopatrol_interfaces' with build type 'ament_cmake'
+[0.240s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/src/autopatrol_interfaces'
+[0.241s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.241s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.241s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.244s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/src/autopatrol_robot' with build type 'ament_python'
+[0.244s] Level 1:colcon.colcon_core.shell:create_environment_hook('autopatrol_robot', 'ament_prefix_path')
+[0.245s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot/share/autopatrol_robot/hook/ament_prefix_path.ps1'
+[0.245s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot/share/autopatrol_robot/hook/ament_prefix_path.dsv'
+[0.245s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot/share/autopatrol_robot/hook/ament_prefix_path.sh'
+[0.246s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.246s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.249s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/src/fishbot_application' with build type 'ament_python'
+[0.250s] Level 1:colcon.colcon_core.shell:create_environment_hook('fishbot_application', 'ament_prefix_path')
+[0.250s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application/share/fishbot_application/hook/ament_prefix_path.ps1'
+[0.250s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application/share/fishbot_application/hook/ament_prefix_path.dsv'
+[0.250s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application/share/fishbot_application/hook/ament_prefix_path.sh'
+[0.251s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.251s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.253s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/src/fishbot_application_cpp' with build type 'ament_cmake'
+[0.253s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/src/fishbot_application_cpp'
+[0.253s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.253s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.263s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/autopatrol_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot:/opt/ros/humble /usr/bin/cmake /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/src/autopatrol_interfaces -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces
+[0.424s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/src/autopatrol_robot'
+[0.424s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.424s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.620s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/src/fishbot_application'
+[0.620s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.620s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.631s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_application_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot:/opt/ros/humble /usr/bin/cmake /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/src/fishbot_application_cpp -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application_cpp
+[0.924s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/autopatrol_robot': PYTHONPATH=/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/autopatrol_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/autopatrol_robot/build --no-deps symlink_data
+[0.951s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_application': PYTHONPATH=/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_application/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_application/build --no-deps symlink_data
+[1.250s] Level 1:colcon.colcon_core.shell:create_environment_hook('autopatrol_robot', 'pythonpath_develop')
+[1.250s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/autopatrol_robot/share/autopatrol_robot/hook/pythonpath_develop.ps1'
+[1.250s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/autopatrol_robot/share/autopatrol_robot/hook/pythonpath_develop.dsv'
+[1.251s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/autopatrol_robot/share/autopatrol_robot/hook/pythonpath_develop.sh'
+[1.254s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot' for CMake module files
+[1.254s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/autopatrol_robot' returned '0': PYTHONPATH=/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/autopatrol_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/autopatrol_robot/build --no-deps symlink_data
+[1.254s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot' for CMake config files
+[1.255s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot/lib'
+[1.255s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot/bin'
+[1.255s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot/lib/pkgconfig/autopatrol_robot.pc'
+[1.255s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot/lib/python3.10/site-packages'
+[1.255s] Level 1:colcon.colcon_core.shell:create_environment_hook('autopatrol_robot', 'pythonpath')
+[1.255s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot/share/autopatrol_robot/hook/pythonpath.ps1'
+[1.255s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot/share/autopatrol_robot/hook/pythonpath.dsv'
+[1.256s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot/share/autopatrol_robot/hook/pythonpath.sh'
+[1.256s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot/bin'
+[1.256s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(autopatrol_robot)
+[1.256s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot/share/autopatrol_robot/package.ps1'
+[1.257s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot/share/autopatrol_robot/package.dsv'
+[1.257s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot/share/autopatrol_robot/package.sh'
+[1.257s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot/share/autopatrol_robot/package.bash'
+[1.267s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot/share/autopatrol_robot/package.zsh'
+[1.267s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot/share/colcon-core/packages/autopatrol_robot)
+[1.269s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/src/fishbot_description' with build type 'ament_cmake'
+[1.269s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/src/fishbot_description'
+[1.270s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.270s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.286s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot:/opt/ros/humble /usr/bin/cmake /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/src/fishbot_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description
+[1.323s] Level 1:colcon.colcon_core.shell:create_environment_hook('fishbot_application', 'pythonpath_develop')
+[1.323s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_application/share/fishbot_application/hook/pythonpath_develop.ps1'
+[1.323s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_application/share/fishbot_application/hook/pythonpath_develop.dsv'
+[1.328s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_application' returned '0': PYTHONPATH=/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_application/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_application/build --no-deps symlink_data
+[1.328s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_application/share/fishbot_application/hook/pythonpath_develop.sh'
+[1.328s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application' for CMake module files
+[1.329s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application' for CMake config files
+[1.329s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application/lib'
+[1.329s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application/bin'
+[1.329s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application/lib/pkgconfig/fishbot_application.pc'
+[1.329s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application/lib/python3.10/site-packages'
+[1.329s] Level 1:colcon.colcon_core.shell:create_environment_hook('fishbot_application', 'pythonpath')
+[1.329s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application/share/fishbot_application/hook/pythonpath.ps1'
+[1.330s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application/share/fishbot_application/hook/pythonpath.dsv'
+[1.330s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application/share/fishbot_application/hook/pythonpath.sh'
+[1.330s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application/bin'
+[1.330s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(fishbot_application)
+[1.331s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application/share/fishbot_application/package.ps1'
+[1.331s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application/share/fishbot_application/package.dsv'
+[1.331s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application/share/fishbot_application/package.sh'
+[1.331s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application/share/fishbot_application/package.bash'
+[1.332s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application/share/fishbot_application/package.zsh'
+[1.332s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application/share/colcon-core/packages/fishbot_application)
+[1.332s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/src/fishbot_navigation2' with build type 'ament_cmake'
+[1.332s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/src/fishbot_navigation2'
+[1.332s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.332s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.352s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_navigation2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot:/opt/ros/humble /usr/bin/cmake /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/src/fishbot_navigation2 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_navigation2
+[2.135s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/autopatrol_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot:/opt/ros/humble /usr/bin/cmake /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/src/autopatrol_interfaces -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces
+[2.136s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/autopatrol_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot:/opt/ros/humble /usr/bin/cmake --build /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/autopatrol_interfaces -- -j4 -l4
+[2.387s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot:/opt/ros/humble /usr/bin/cmake /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/src/fishbot_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description
+[2.388s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot:/opt/ros/humble /usr/bin/cmake --build /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_description -- -j4 -l4
+[2.525s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_navigation2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot:/opt/ros/humble /usr/bin/cmake /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/src/fishbot_navigation2 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_navigation2
+[2.536s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_navigation2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot:/opt/ros/humble /usr/bin/cmake --build /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_navigation2 -- -j4 -l4
+[2.562s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot:/opt/ros/humble /usr/bin/cmake --build /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_description -- -j4 -l4
+[2.574s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot:/opt/ros/humble /usr/bin/cmake --install /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_description
+[2.609s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_navigation2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot:/opt/ros/humble /usr/bin/cmake --build /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_navigation2 -- -j4 -l4
+[2.611s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_navigation2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot:/opt/ros/humble /usr/bin/cmake --install /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_navigation2
+[2.689s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_application_cpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot:/opt/ros/humble /usr/bin/cmake /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/src/fishbot_application_cpp -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application_cpp
+[2.689s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_application_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot:/opt/ros/humble /usr/bin/cmake --build /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_application_cpp -- -j4 -l4
+[3.115s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(fishbot_navigation2)
+[3.116s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_navigation2' for CMake module files
+[3.116s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_navigation2' for CMake config files
+[3.116s] Level 1:colcon.colcon_core.shell:create_environment_hook('fishbot_navigation2', 'cmake_prefix_path')
+[3.116s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_navigation2/share/fishbot_navigation2/hook/cmake_prefix_path.ps1'
+[3.117s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_navigation2/share/fishbot_navigation2/hook/cmake_prefix_path.dsv'
+[3.117s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_navigation2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot:/opt/ros/humble /usr/bin/cmake --install /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_navigation2
+[3.117s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_navigation2/share/fishbot_navigation2/hook/cmake_prefix_path.sh'
+[3.118s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_navigation2/bin'
+[3.118s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_navigation2/lib/pkgconfig/fishbot_navigation2.pc'
+[3.118s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_navigation2/lib/python3.10/site-packages'
+[3.119s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_navigation2/bin'
+[3.119s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_navigation2/share/fishbot_navigation2/package.ps1'
+[3.127s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_navigation2/share/fishbot_navigation2/package.dsv'
+[3.132s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_navigation2/share/fishbot_navigation2/package.sh'
+[3.132s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_navigation2/share/fishbot_navigation2/package.bash'
+[3.132s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_navigation2/share/fishbot_navigation2/package.zsh'
+[3.132s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_navigation2/share/colcon-core/packages/fishbot_navigation2)
+[3.133s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(fishbot_navigation2)
+[3.133s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_navigation2' for CMake module files
+[3.133s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_navigation2' for CMake config files
+[3.133s] Level 1:colcon.colcon_core.shell:create_environment_hook('fishbot_navigation2', 'cmake_prefix_path')
+[3.133s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_navigation2/share/fishbot_navigation2/hook/cmake_prefix_path.ps1'
+[3.139s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_navigation2/share/fishbot_navigation2/hook/cmake_prefix_path.dsv'
+[3.142s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_navigation2/share/fishbot_navigation2/hook/cmake_prefix_path.sh'
+[3.143s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_navigation2/bin'
+[3.143s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_navigation2/lib/pkgconfig/fishbot_navigation2.pc'
+[3.143s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_navigation2/lib/python3.10/site-packages'
+[3.143s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_navigation2/bin'
+[3.147s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_navigation2/share/fishbot_navigation2/package.ps1'
+[3.148s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_navigation2/share/fishbot_navigation2/package.dsv'
+[3.151s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_navigation2/share/fishbot_navigation2/package.sh'
+[3.152s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_navigation2/share/fishbot_navigation2/package.bash'
+[3.152s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_navigation2/share/fishbot_navigation2/package.zsh'
+[3.165s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_navigation2/share/colcon-core/packages/fishbot_navigation2)
+[3.166s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/src/nav2_custom_controller' with build type 'ament_cmake'
+[3.166s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/src/nav2_custom_controller'
+[3.166s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.166s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.321s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/nav2_custom_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot:/opt/ros/humble /usr/bin/cmake /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/src/nav2_custom_controller -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller
+[3.470s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(fishbot_description)
+[3.470s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description' for CMake module files
+[3.471s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot:/opt/ros/humble /usr/bin/cmake --install /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_description
+[3.471s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description' for CMake config files
+[3.472s] Level 1:colcon.colcon_core.shell:create_environment_hook('fishbot_description', 'cmake_prefix_path')
+[3.472s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/share/fishbot_description/hook/cmake_prefix_path.ps1'
+[3.472s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/share/fishbot_description/hook/cmake_prefix_path.dsv'
+[3.472s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/share/fishbot_description/hook/cmake_prefix_path.sh'
+[3.472s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/bin'
+[3.472s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/lib/pkgconfig/fishbot_description.pc'
+[3.473s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/lib/python3.10/site-packages'
+[3.473s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/bin'
+[3.473s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/share/fishbot_description/package.ps1'
+[3.473s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/share/fishbot_description/package.dsv'
+[3.473s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/share/fishbot_description/package.sh'
+[3.474s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/share/fishbot_description/package.bash'
+[3.474s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/share/fishbot_description/package.zsh'
+[3.474s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/share/colcon-core/packages/fishbot_description)
+[3.474s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(fishbot_description)
+[3.474s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description' for CMake module files
+[3.474s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description' for CMake config files
+[3.475s] Level 1:colcon.colcon_core.shell:create_environment_hook('fishbot_description', 'cmake_prefix_path')
+[3.475s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/share/fishbot_description/hook/cmake_prefix_path.ps1'
+[3.475s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/share/fishbot_description/hook/cmake_prefix_path.dsv'
+[3.476s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/share/fishbot_description/hook/cmake_prefix_path.sh'
+[3.476s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/bin'
+[3.476s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/lib/pkgconfig/fishbot_description.pc'
+[3.476s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/lib/python3.10/site-packages'
+[3.477s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/bin'
+[3.477s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/share/fishbot_description/package.ps1'
+[3.479s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/share/fishbot_description/package.dsv'
+[3.481s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/share/fishbot_description/package.sh'
+[3.482s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/share/fishbot_description/package.bash'
+[3.482s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/share/fishbot_description/package.zsh'
+[3.483s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/share/colcon-core/packages/fishbot_description)
+[3.483s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/src/nav2_custom_planner' with build type 'ament_cmake'
+[3.483s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/src/nav2_custom_planner'
+[3.484s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.484s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.507s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/nav2_custom_planner': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot:/opt/ros/humble /usr/bin/cmake /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/src/nav2_custom_planner -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_planner
+[4.977s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/autopatrol_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot:/opt/ros/humble /usr/bin/cmake --build /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/autopatrol_interfaces -- -j4 -l4
+[4.983s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/autopatrol_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot:/opt/ros/humble /usr/bin/cmake --install /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/autopatrol_interfaces
+[5.455s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/nav2_custom_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot:/opt/ros/humble /usr/bin/cmake /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/src/nav2_custom_controller -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller
+[5.455s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/nav2_custom_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot:/opt/ros/humble /usr/bin/cmake --build /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/nav2_custom_controller -- -j4 -l4
+[5.541s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(autopatrol_interfaces)
+[5.541s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces' for CMake module files
+[5.542s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces' for CMake config files
+[5.542s] Level 1:colcon.colcon_core.shell:create_environment_hook('autopatrol_interfaces', 'cmake_prefix_path')
+[5.542s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/hook/cmake_prefix_path.ps1'
+[5.543s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/hook/cmake_prefix_path.dsv'
+[5.543s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/hook/cmake_prefix_path.sh'
+[5.543s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/lib'
+[5.543s] Level 1:colcon.colcon_core.shell:create_environment_hook('autopatrol_interfaces', 'ld_library_path_lib')
+[5.543s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/hook/ld_library_path_lib.ps1'
+[5.543s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/hook/ld_library_path_lib.dsv'
+[5.544s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/hook/ld_library_path_lib.sh'
+[5.544s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/bin'
+[5.544s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/lib/pkgconfig/autopatrol_interfaces.pc'
+[5.544s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/lib/python3.10/site-packages'
+[5.544s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/bin'
+[5.545s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/package.ps1'
+[5.548s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/package.dsv'
+[5.548s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/package.sh'
+[5.548s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/package.bash'
+[5.549s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/package.zsh'
+[5.549s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/colcon-core/packages/autopatrol_interfaces)
+[5.552s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(autopatrol_interfaces)
+[5.552s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces' for CMake module files
+[5.553s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces' for CMake config files
+[5.553s] Level 1:colcon.colcon_core.shell:create_environment_hook('autopatrol_interfaces', 'cmake_prefix_path')
+[5.553s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/hook/cmake_prefix_path.ps1'
+[5.554s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/hook/cmake_prefix_path.dsv'
+[5.555s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/autopatrol_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot:/opt/ros/humble /usr/bin/cmake --install /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/autopatrol_interfaces
+[5.556s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/hook/cmake_prefix_path.sh'
+[5.557s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/lib'
+[5.557s] Level 1:colcon.colcon_core.shell:create_environment_hook('autopatrol_interfaces', 'ld_library_path_lib')
+[5.557s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/hook/ld_library_path_lib.ps1'
+[5.558s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/hook/ld_library_path_lib.dsv'
+[5.558s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/hook/ld_library_path_lib.sh'
+[5.559s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/bin'
+[5.559s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/lib/pkgconfig/autopatrol_interfaces.pc'
+[5.559s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/lib/python3.10/site-packages'
+[5.559s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/bin'
+[5.559s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/package.ps1'
+[5.560s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/package.dsv'
+[5.561s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/package.sh'
+[5.561s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/package.bash'
+[5.562s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/autopatrol_interfaces/package.zsh'
+[5.562s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_interfaces/share/colcon-core/packages/autopatrol_interfaces)
+[5.565s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/nav2_custom_planner' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot:/opt/ros/humble /usr/bin/cmake /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/src/nav2_custom_planner -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_planner
+[5.566s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/nav2_custom_planner': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot:/opt/ros/humble /usr/bin/cmake --build /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/nav2_custom_planner -- -j4 -l4
+[6.402s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_application_cpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot:/opt/ros/humble /usr/bin/cmake --build /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_application_cpp -- -j4 -l4
+[6.405s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_application_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot:/opt/ros/humble /usr/bin/cmake --install /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_application_cpp
+[6.541s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(fishbot_application_cpp)
+[6.541s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application_cpp' for CMake module files
+[6.541s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application_cpp' for CMake config files
+[6.542s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_application_cpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot:/opt/ros/humble /usr/bin/cmake --install /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_application_cpp
+[6.542s] Level 1:colcon.colcon_core.shell:create_environment_hook('fishbot_application_cpp', 'cmake_prefix_path')
+[6.542s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application_cpp/share/fishbot_application_cpp/hook/cmake_prefix_path.ps1'
+[6.543s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application_cpp/share/fishbot_application_cpp/hook/cmake_prefix_path.dsv'
+[6.543s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application_cpp/share/fishbot_application_cpp/hook/cmake_prefix_path.sh'
+[6.543s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application_cpp/lib'
+[6.543s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application_cpp/bin'
+[6.543s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application_cpp/lib/pkgconfig/fishbot_application_cpp.pc'
+[6.543s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application_cpp/lib/python3.10/site-packages'
+[6.544s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application_cpp/bin'
+[6.544s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application_cpp/share/fishbot_application_cpp/package.ps1'
+[6.544s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application_cpp/share/fishbot_application_cpp/package.dsv'
+[6.544s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application_cpp/share/fishbot_application_cpp/package.sh'
+[6.544s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application_cpp/share/fishbot_application_cpp/package.bash'
+[6.544s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application_cpp/share/fishbot_application_cpp/package.zsh'
+[6.545s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application_cpp/share/colcon-core/packages/fishbot_application_cpp)
+[6.545s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(fishbot_application_cpp)
+[6.545s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application_cpp' for CMake module files
+[6.545s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application_cpp' for CMake config files
+[6.545s] Level 1:colcon.colcon_core.shell:create_environment_hook('fishbot_application_cpp', 'cmake_prefix_path')
+[6.545s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application_cpp/share/fishbot_application_cpp/hook/cmake_prefix_path.ps1'
+[6.546s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application_cpp/share/fishbot_application_cpp/hook/cmake_prefix_path.dsv'
+[6.548s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application_cpp/share/fishbot_application_cpp/hook/cmake_prefix_path.sh'
+[6.548s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application_cpp/lib'
+[6.549s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application_cpp/bin'
+[6.549s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application_cpp/lib/pkgconfig/fishbot_application_cpp.pc'
+[6.549s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application_cpp/lib/python3.10/site-packages'
+[6.549s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application_cpp/bin'
+[6.549s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application_cpp/share/fishbot_application_cpp/package.ps1'
+[6.550s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application_cpp/share/fishbot_application_cpp/package.dsv'
+[6.550s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application_cpp/share/fishbot_application_cpp/package.sh'
+[6.551s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application_cpp/share/fishbot_application_cpp/package.bash'
+[6.552s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application_cpp/share/fishbot_application_cpp/package.zsh'
+[6.552s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application_cpp/share/colcon-core/packages/fishbot_application_cpp)
+[8.883s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/nav2_custom_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot:/opt/ros/humble /usr/bin/cmake --build /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/nav2_custom_controller -- -j4 -l4
+[8.884s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/nav2_custom_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot:/opt/ros/humble /usr/bin/cmake --install /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/nav2_custom_controller
+[8.929s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/nav2_custom_planner' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot:/opt/ros/humble /usr/bin/cmake --build /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/nav2_custom_planner -- -j4 -l4
+[8.929s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/nav2_custom_planner': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot:/opt/ros/humble /usr/bin/cmake --install /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/nav2_custom_planner
+[9.030s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(nav2_custom_controller)
+[9.031s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller' for CMake module files
+[9.031s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/nav2_custom_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot:/opt/ros/humble /usr/bin/cmake --install /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/nav2_custom_controller
+[9.031s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller' for CMake config files
+[9.031s] Level 1:colcon.colcon_core.shell:create_environment_hook('nav2_custom_controller', 'cmake_prefix_path')
+[9.032s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller/share/nav2_custom_controller/hook/cmake_prefix_path.ps1'
+[9.032s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller/share/nav2_custom_controller/hook/cmake_prefix_path.dsv'
+[9.032s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller/share/nav2_custom_controller/hook/cmake_prefix_path.sh'
+[9.033s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller/lib'
+[9.033s] Level 1:colcon.colcon_core.shell:create_environment_hook('nav2_custom_controller', 'ld_library_path_lib')
+[9.033s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller/share/nav2_custom_controller/hook/ld_library_path_lib.ps1'
+[9.033s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller/share/nav2_custom_controller/hook/ld_library_path_lib.dsv'
+[9.033s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller/share/nav2_custom_controller/hook/ld_library_path_lib.sh'
+[9.033s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller/bin'
+[9.033s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller/lib/pkgconfig/nav2_custom_controller.pc'
+[9.034s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller/lib/python3.10/site-packages'
+[9.034s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller/bin'
+[9.034s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller/share/nav2_custom_controller/package.ps1'
+[9.034s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller/share/nav2_custom_controller/package.dsv'
+[9.035s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller/share/nav2_custom_controller/package.sh'
+[9.035s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller/share/nav2_custom_controller/package.bash'
+[9.035s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller/share/nav2_custom_controller/package.zsh'
+[9.035s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller/share/colcon-core/packages/nav2_custom_controller)
+[9.036s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(nav2_custom_controller)
+[9.036s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller' for CMake module files
+[9.036s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller' for CMake config files
+[9.036s] Level 1:colcon.colcon_core.shell:create_environment_hook('nav2_custom_controller', 'cmake_prefix_path')
+[9.036s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller/share/nav2_custom_controller/hook/cmake_prefix_path.ps1'
+[9.037s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller/share/nav2_custom_controller/hook/cmake_prefix_path.dsv'
+[9.037s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller/share/nav2_custom_controller/hook/cmake_prefix_path.sh'
+[9.038s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller/lib'
+[9.038s] Level 1:colcon.colcon_core.shell:create_environment_hook('nav2_custom_controller', 'ld_library_path_lib')
+[9.039s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller/share/nav2_custom_controller/hook/ld_library_path_lib.ps1'
+[9.039s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller/share/nav2_custom_controller/hook/ld_library_path_lib.dsv'
+[9.039s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller/share/nav2_custom_controller/hook/ld_library_path_lib.sh'
+[9.040s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller/bin'
+[9.040s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller/lib/pkgconfig/nav2_custom_controller.pc'
+[9.040s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller/lib/python3.10/site-packages'
+[9.040s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller/bin'
+[9.040s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller/share/nav2_custom_controller/package.ps1'
+[9.041s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller/share/nav2_custom_controller/package.dsv'
+[9.041s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller/share/nav2_custom_controller/package.sh'
+[9.042s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller/share/nav2_custom_controller/package.bash'
+[9.042s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller/share/nav2_custom_controller/package.zsh'
+[9.042s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller/share/colcon-core/packages/nav2_custom_controller)
+[9.074s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(nav2_custom_planner)
+[9.074s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_planner' for CMake module files
+[9.074s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/nav2_custom_planner' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot:/opt/ros/humble /usr/bin/cmake --install /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/nav2_custom_planner
+[9.075s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_planner' for CMake config files
+[9.075s] Level 1:colcon.colcon_core.shell:create_environment_hook('nav2_custom_planner', 'cmake_prefix_path')
+[9.075s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_planner/share/nav2_custom_planner/hook/cmake_prefix_path.ps1'
+[9.075s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_planner/share/nav2_custom_planner/hook/cmake_prefix_path.dsv'
+[9.076s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_planner/share/nav2_custom_planner/hook/cmake_prefix_path.sh'
+[9.076s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_planner/lib'
+[9.076s] Level 1:colcon.colcon_core.shell:create_environment_hook('nav2_custom_planner', 'ld_library_path_lib')
+[9.076s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_planner/share/nav2_custom_planner/hook/ld_library_path_lib.ps1'
+[9.077s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_planner/share/nav2_custom_planner/hook/ld_library_path_lib.dsv'
+[9.077s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_planner/share/nav2_custom_planner/hook/ld_library_path_lib.sh'
+[9.077s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_planner/bin'
+[9.077s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_planner/lib/pkgconfig/nav2_custom_planner.pc'
+[9.077s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_planner/lib/python3.10/site-packages'
+[9.078s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_planner/bin'
+[9.078s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_planner/share/nav2_custom_planner/package.ps1'
+[9.078s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_planner/share/nav2_custom_planner/package.dsv'
+[9.078s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_planner/share/nav2_custom_planner/package.sh'
+[9.079s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_planner/share/nav2_custom_planner/package.bash'
+[9.079s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_planner/share/nav2_custom_planner/package.zsh'
+[9.079s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_planner/share/colcon-core/packages/nav2_custom_planner)
+[9.079s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(nav2_custom_planner)
+[9.080s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_planner' for CMake module files
+[9.080s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_planner' for CMake config files
+[9.080s] Level 1:colcon.colcon_core.shell:create_environment_hook('nav2_custom_planner', 'cmake_prefix_path')
+[9.080s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_planner/share/nav2_custom_planner/hook/cmake_prefix_path.ps1'
+[9.080s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_planner/share/nav2_custom_planner/hook/cmake_prefix_path.dsv'
+[9.081s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_planner/share/nav2_custom_planner/hook/cmake_prefix_path.sh'
+[9.081s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_planner/lib'
+[9.081s] Level 1:colcon.colcon_core.shell:create_environment_hook('nav2_custom_planner', 'ld_library_path_lib')
+[9.081s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_planner/share/nav2_custom_planner/hook/ld_library_path_lib.ps1'
+[9.082s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_planner/share/nav2_custom_planner/hook/ld_library_path_lib.dsv'
+[9.082s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_planner/share/nav2_custom_planner/hook/ld_library_path_lib.sh'
+[9.082s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_planner/bin'
+[9.082s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_planner/lib/pkgconfig/nav2_custom_planner.pc'
+[9.083s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_planner/lib/python3.10/site-packages'
+[9.083s] Level 1:colcon.colcon_core.environment:checking '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_planner/bin'
+[9.083s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_planner/share/nav2_custom_planner/package.ps1'
+[9.084s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_planner/share/nav2_custom_planner/package.dsv'
+[9.084s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_planner/share/nav2_custom_planner/package.sh'
+[9.085s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_planner/share/nav2_custom_planner/package.bash'
+[9.085s] INFO:colcon.colcon_core.shell:Creating package script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_planner/share/nav2_custom_planner/package.zsh'
+[9.085s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_planner/share/colcon-core/packages/nav2_custom_planner)
+[9.086s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[9.086s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[9.086s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[9.086s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[9.091s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[9.091s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[9.091s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[9.126s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[9.126s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/local_setup.ps1'
+[9.127s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/_local_setup_util_ps1.py'
+[9.127s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/setup.ps1'
+[9.128s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/local_setup.sh'
+[9.128s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/_local_setup_util_sh.py'
+[9.129s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/setup.sh'
+[9.129s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/local_setup.bash'
+[9.129s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/setup.bash'
+[9.130s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/local_setup.zsh'
+[9.130s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/setup.zsh'

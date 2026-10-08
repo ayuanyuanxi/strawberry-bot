@@ -1,0 +1,74 @@
+[0.154s] Invoking command in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/nav2_custom_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot:/opt/ros/humble /usr/bin/cmake /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/src/nav2_custom_controller -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller
+[0.273s] -- The C compiler identification is GNU 11.4.0
+[0.398s] -- The CXX compiler identification is GNU 11.4.0
+[0.407s] -- Detecting C compiler ABI info
+[0.665s] -- Detecting C compiler ABI info - done
+[0.672s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.672s] -- Detecting C compile features
+[0.687s] -- Detecting C compile features - done
+[0.687s] -- Detecting CXX compiler ABI info
+[0.897s] -- Detecting CXX compiler ABI info - done
+[0.912s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.913s] -- Detecting CXX compile features
+[0.913s] -- Detecting CXX compile features - done
+[0.922s] -- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.091s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.198s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.224s] -- Found nav2_core: 1.1.20 (/opt/ros/humble/share/nav2_core/cmake)
+[1.261s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.261s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.270s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.280s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.309s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.342s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.351s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.457s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[1.476s] -- Found FastRTPS: /opt/ros/humble/include  
+[1.526s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.530s] -- Looking for pthread.h
+[1.632s] -- Looking for pthread.h - found
+[1.632s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.762s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.763s] -- Found Threads: TRUE  
+[2.015s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[2.015s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[2.113s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[2.222s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[2.222s] -- Configured cppcheck include dirs: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/src/nav2_custom_controller/include
+[2.223s] -- Configured cppcheck exclude dirs and/or files: 
+[2.223s] -- Added test 'lint_cmake' to check CMake code style
+[2.223s] -- Added test 'uncrustify' to check C / C++ code style
+[2.223s] -- Configured uncrustify additional arguments: 
+[2.224s] -- Added test 'xmllint' to check XML markup files
+[2.232s] -- Configuring done
+[2.279s] -- Generating done
+[2.279s] -- Build files have been written to: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/nav2_custom_controller
+[2.288s] Invoked command in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/nav2_custom_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot:/opt/ros/humble /usr/bin/cmake /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/src/nav2_custom_controller -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller
+[2.288s] Invoking command in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/nav2_custom_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot:/opt/ros/humble /usr/bin/cmake --build /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/nav2_custom_controller -- -j4 -l4
+[2.348s] [ 50%] [32mBuilding CXX object CMakeFiles/nav2_custom_controller_plugin.dir/src/custom_controller.cpp.o[0m
+[5.524s] [100%] [32m[1mLinking CXX shared library libnav2_custom_controller_plugin.so[0m
+[5.692s] [100%] Built target nav2_custom_controller_plugin
+[5.716s] Invoked command in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/nav2_custom_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot:/opt/ros/humble /usr/bin/cmake --build /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/nav2_custom_controller -- -j4 -l4
+[5.717s] Invoking command in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/nav2_custom_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot:/opt/ros/humble /usr/bin/cmake --install /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/nav2_custom_controller
+[5.721s] -- Install configuration: ""
+[5.721s] -- Execute custom install script
+[5.721s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller/lib/libnav2_custom_controller_plugin.so
+[5.728s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller/include//nav2_custom_controller/custom_controller.hpp
+[5.734s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller/share/nav2_custom_controller//nav2_custom_controller.xml
+[5.742s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller/share/ament_index/resource_index/package_run_dependencies/nav2_custom_controller
+[5.749s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller/share/ament_index/resource_index/parent_prefix_path/nav2_custom_controller
+[5.755s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller/share/nav2_custom_controller/environment/ament_prefix_path.sh
+[5.762s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller/share/nav2_custom_controller/environment/ament_prefix_path.dsv
+[5.770s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller/share/nav2_custom_controller/environment/path.sh
+[5.776s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller/share/nav2_custom_controller/environment/path.dsv
+[5.782s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller/share/nav2_custom_controller/local_setup.bash
+[5.793s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller/share/nav2_custom_controller/local_setup.sh
+[5.801s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller/share/nav2_custom_controller/local_setup.zsh
+[5.811s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller/share/nav2_custom_controller/local_setup.dsv
+[5.818s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller/share/nav2_custom_controller/package.dsv
+[5.827s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller/share/ament_index/resource_index/packages/nav2_custom_controller
+[5.832s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller/share/ament_index/resource_index/nav2_core__pluginlib__plugin/nav2_custom_controller
+[5.841s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller/share/nav2_custom_controller/cmake/nav2_custom_controllerConfig.cmake
+[5.849s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller/share/nav2_custom_controller/cmake/nav2_custom_controllerConfig-version.cmake
+[5.855s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/nav2_custom_controller/share/nav2_custom_controller/package.xml
+[5.864s] Invoked command in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/nav2_custom_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot:/opt/ros/humble /usr/bin/cmake --install /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/nav2_custom_controller

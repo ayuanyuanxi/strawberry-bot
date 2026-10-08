@@ -1,0 +1,224 @@
+<?xml version="1.0" ?>
+<sdf version="1.7">
+  <world name="default">
+
+    <!-- 太阳光 -->
+    <light name="sun" type="directional">
+      <cast_shadows>1</cast_shadows>
+      <pose>0 0 10 0 -0 0</pose>
+      <diffuse>0.8 0.8 0.8 1</diffuse>
+      <specular>0.2 0.2 0.2 1</specular>
+      <attenuation>
+        <range>1000</range>
+        <constant>0.9</constant>
+        <linear>0.01</linear>
+        <quadratic>0.001</quadratic>
+      </attenuation>
+      <direction>-0.5 0.1 -0.9</direction>
+    </light>
+
+    <!-- 地面 -->
+    <model name="ground_plane">
+      <static>1</static>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>100 100</size>
+            </plane>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>100</mu>
+                <mu2>50</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="visual">
+          <cast_shadows>0</cast_shadows>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>100 100</size>
+            </plane>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Grey</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <gravity>0 0 -9.8</gravity>
+    <magnetic_field>6e-06 2.3e-05 -4.2e-05</magnetic_field>
+    <atmosphere type="adiabatic"/>
+    <physics type="ode">
+      <max_step_size>0.001</max_step_size>
+      <real_time_factor>1</real_time_factor>
+      <real_time_update_rate>1000</real_time_update_rate>
+    </physics>
+    <scene>
+      <ambient>0.4 0.4 0.4 1</ambient>
+      <background>0.7 0.7 0.7 1</background>
+      <shadows>1</shadows>
+    </scene>
+
+    <!-- ===================================================================
+         S 型草莓园围墙
+         外框: x in [-6, +6], y in [-5, +5]
+         内部 4 排 "草莓垄" 墙, 在 y = +3 / +1 / -1 / -3 交替左/右留口
+         墙体厚 0.15m, 高 0.5m
+         =================================================================== -->
+
+    <!-- 外墙 顶 -->
+    <model name="wall_outer_top">
+      <static>1</static>
+      <pose>0 5 0.25 0 0 0</pose>
+      <link name="link">
+        <collision name="c">
+          <geometry><box><size>12.15 0.15 0.5</size></box></geometry>
+        </collision>
+        <visual name="v">
+          <geometry><box><size>12.15 0.15 0.5</size></box></geometry>
+          <material>
+            <ambient>0.55 0.35 0.20 1</ambient>
+            <diffuse>0.55 0.35 0.20 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- 外墙 底 -->
+    <model name="wall_outer_bottom">
+      <static>1</static>
+      <pose>0 -5 0.25 0 0 0</pose>
+      <link name="link">
+        <collision name="c">
+          <geometry><box><size>12.15 0.15 0.5</size></box></geometry>
+        </collision>
+        <visual name="v">
+          <geometry><box><size>12.15 0.15 0.5</size></box></geometry>
+          <material>
+            <ambient>0.55 0.35 0.20 1</ambient>
+            <diffuse>0.55 0.35 0.20 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- 外墙 左 -->
+    <model name="wall_outer_left">
+      <static>1</static>
+      <pose>-6 0 0.25 0 0 0</pose>
+      <link name="link">
+        <collision name="c">
+          <geometry><box><size>0.15 10.0 0.5</size></box></geometry>
+        </collision>
+        <visual name="v">
+          <geometry><box><size>0.15 10.0 0.5</size></box></geometry>
+          <material>
+            <ambient>0.55 0.35 0.20 1</ambient>
+            <diffuse>0.55 0.35 0.20 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- 外墙 右 -->
+    <model name="wall_outer_right">
+      <static>1</static>
+      <pose>6 0 0.25 0 0 0</pose>
+      <link name="link">
+        <collision name="c">
+          <geometry><box><size>0.15 10.0 0.5</size></box></geometry>
+        </collision>
+        <visual name="v">
+          <geometry><box><size>0.15 10.0 0.5</size></box></geometry>
+          <material>
+            <ambient>0.55 0.35 0.20 1</ambient>
+            <diffuse>0.55 0.35 0.20 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- 第1排草莓垄: y=+3, x in [-6, +4], 右侧留口 -->
+    <model name="row_1">
+      <static>1</static>
+      <pose>-1 3 0.25 0 0 0</pose>
+      <link name="link">
+        <collision name="c">
+          <geometry><box><size>10.0 0.15 0.5</size></box></geometry>
+        </collision>
+        <visual name="v">
+          <geometry><box><size>10.0 0.15 0.5</size></box></geometry>
+          <material>
+            <ambient>0.20 0.55 0.20 1</ambient>
+            <diffuse>0.20 0.55 0.20 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- 第2排草莓垄: y=+1, x in [-4, +6], 左侧留口 -->
+    <model name="row_2">
+      <static>1</static>
+      <pose>1 1 0.25 0 0 0</pose>
+      <link name="link">
+        <collision name="c">
+          <geometry><box><size>10.0 0.15 0.5</size></box></geometry>
+        </collision>
+        <visual name="v">
+          <geometry><box><size>10.0 0.15 0.5</size></box></geometry>
+          <material>
+            <ambient>0.20 0.55 0.20 1</ambient>
+            <diffuse>0.20 0.55 0.20 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- 第3排草莓垄: y=-1, x in [-6, +4], 右侧留口 -->
+    <model name="row_3">
+      <static>1</static>
+      <pose>-1 -1 0.25 0 0 0</pose>
+      <link name="link">
+        <collision name="c">
+          <geometry><box><size>10.0 0.15 0.5</size></box></geometry>
+        </collision>
+        <visual name="v">
+          <geometry><box><size>10.0 0.15 0.5</size></box></geometry>
+          <material>
+            <ambient>0.20 0.55 0.20 1</ambient>
+            <diffuse>0.20 0.55 0.20 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- 第4排草莓垄: y=-3, x in [-4, +6], 左侧留口 -->
+    <model name="row_4">
+      <static>1</static>
+      <pose>1 -3 0.25 0 0 0</pose>
+      <link name="link">
+        <collision name="c">
+          <geometry><box><size>10.0 0.15 0.5</size></box></geometry>
+        </collision>
+        <visual name="v">
+          <geometry><box><size>10.0 0.15 0.5</size></box></geometry>
+          <material>
+            <ambient>0.20 0.55 0.20 1</ambient>
+            <diffuse>0.20 0.55 0.20 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+  </world>
+</sdf>

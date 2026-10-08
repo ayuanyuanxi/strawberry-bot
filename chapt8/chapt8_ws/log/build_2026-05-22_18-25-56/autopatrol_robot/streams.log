@@ -1,0 +1,29 @@
+[0.678s] Invoking command in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/autopatrol_robot': PYTHONPATH=/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/autopatrol_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/autopatrol_robot/build --no-deps symlink_data
+[0.870s] running develop
+[0.960s] running egg_info
+[0.961s] creating autopatrol_robot.egg-info
+[0.961s] writing autopatrol_robot.egg-info/PKG-INFO
+[0.961s] writing dependency_links to autopatrol_robot.egg-info/dependency_links.txt
+[0.961s] writing entry points to autopatrol_robot.egg-info/entry_points.txt
+[0.961s] writing requirements to autopatrol_robot.egg-info/requires.txt
+[0.961s] writing top-level names to autopatrol_robot.egg-info/top_level.txt
+[0.962s] writing manifest file 'autopatrol_robot.egg-info/SOURCES.txt'
+[0.963s] reading manifest file 'autopatrol_robot.egg-info/SOURCES.txt'
+[0.968s] writing manifest file 'autopatrol_robot.egg-info/SOURCES.txt'
+[0.970s] running build_ext
+[0.971s] Creating /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot/lib/python3.10/site-packages/autopatrol-robot.egg-link (link to .)
+[0.971s] Installing patrol_node script to /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot/lib/autopatrol_robot
+[0.971s] Installing speaker script to /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot/lib/autopatrol_robot
+[0.971s] 
+[0.971s] Installed /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/autopatrol_robot
+[0.972s] running symlink_data
+[0.972s] creating /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot/share/ament_index
+[0.972s] creating /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot/share/ament_index/resource_index
+[0.972s] creating /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot/share/ament_index/resource_index/packages
+[0.972s] symbolically linking /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/autopatrol_robot/resource/autopatrol_robot -> /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot/share/ament_index/resource_index/packages
+[0.972s] symbolically linking /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/autopatrol_robot/package.xml -> /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot/share/autopatrol_robot
+[0.972s] creating /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot/share/autopatrol_robot/config
+[0.972s] symbolically linking /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/autopatrol_robot/config/patrol_config.yaml -> /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot/share/autopatrol_robot/config
+[0.972s] creating /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot/share/autopatrol_robot/launch
+[0.972s] symbolically linking /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/autopatrol_robot/launch/autopatrol.launch.py -> /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot/share/autopatrol_robot/launch
+[1.007s] Invoked command in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/autopatrol_robot' returned '0': PYTHONPATH=/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/autopatrol_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/autopatrol_robot/build --no-deps symlink_data

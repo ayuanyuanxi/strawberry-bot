@@ -1,0 +1,1 @@
+/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/autopatrol_interfaces/rosidl_generator_py/autopatrol_interfaces/srv/_speach_text_s.c

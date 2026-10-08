@@ -1,0 +1,69 @@
+[0.015s] Invoking command in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot:/opt/ros/humble /usr/bin/cmake /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/src/fishbot_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description
+[0.097s] -- The C compiler identification is GNU 11.4.0
+[0.168s] -- The CXX compiler identification is GNU 11.4.0
+[0.178s] -- Detecting C compiler ABI info
+[0.309s] -- Detecting C compiler ABI info - done
+[0.311s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.312s] -- Detecting C compile features
+[0.313s] -- Detecting C compile features - done
+[0.324s] -- Detecting CXX compiler ABI info
+[0.468s] -- Detecting CXX compiler ABI info - done
+[0.468s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.468s] -- Detecting CXX compile features
+[0.471s] -- Detecting CXX compile features - done
+[0.472s] -- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.731s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.870s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.912s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.068s] -- Added test 'flake8' to check Python code syntax and style conventions
+[1.068s] -- Added test 'lint_cmake' to check CMake code style
+[1.068s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[1.071s] -- Added test 'xmllint' to check XML markup files
+[1.072s] -- Configuring done
+[1.082s] -- Generating done
+[1.094s] -- Build files have been written to: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_description
+[1.116s] Invoked command in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot:/opt/ros/humble /usr/bin/cmake /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/src/fishbot_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description
+[1.117s] Invoking command in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot:/opt/ros/humble /usr/bin/cmake --build /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_description -- -j4 -l4
+[1.291s] Invoked command in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot:/opt/ros/humble /usr/bin/cmake --build /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_description -- -j4 -l4
+[1.302s] Invoking command in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot:/opt/ros/humble /usr/bin/cmake --install /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_description
+[1.308s] -- Install configuration: ""
+[1.309s] -- Execute custom install script
+[1.309s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/share/fishbot_description/launch/display_robot.launch.py
+[1.319s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/share/fishbot_description/launch/gazebo_sim.launch.py
+[1.343s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/share/fishbot_description/urdf/first_robot.gv
+[1.347s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/share/fishbot_description/urdf/first_robot.pdf
+[1.361s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/share/fishbot_description/urdf/first_robot.urdf
+[1.379s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/share/fishbot_description/urdf/first_robot.urdf.xacro
+[1.388s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/share/fishbot_description/urdf/fishbot/actuator/caster.urdf.xacro
+[1.412s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/share/fishbot_description/urdf/fishbot/actuator/wheel.urdf.xacro
+[1.412s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/share/fishbot_description/urdf/fishbot/base.urdf.xacro
+[1.421s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/share/fishbot_description/urdf/fishbot/common_inertia.xacro
+[1.454s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/share/fishbot_description/urdf/fishbot/fishbot.ros2_control.xacro
+[1.470s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/share/fishbot_description/urdf/fishbot/fishbot.urdf.xacro
+[1.487s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/share/fishbot_description/urdf/fishbot/plugins/gazebo_control_plugin.xacro
+[1.505s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/share/fishbot_description/urdf/fishbot/plugins/gazebo_sensor_plugin.xacro
+[1.521s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/share/fishbot_description/urdf/fishbot/sensor/camera.urdf.xacro
+[1.542s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/share/fishbot_description/urdf/fishbot/sensor/imu.urdf.xacro
+[1.568s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/share/fishbot_description/urdf/fishbot/sensor/laser.urdf.xacro
+[1.601s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/share/fishbot_description/config/fishbot_ros2_controller.yaml
+[1.617s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/share/fishbot_description/config/rviz/dispaly_model.rviz
+[1.652s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/share/fishbot_description/world/custom_room.world
+[1.703s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/share/fishbot_description/world/room/model.config
+[1.703s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/share/fishbot_description/world/room/model.sdf
+[1.754s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/share/fishbot_description/world/s_maze.world
+[1.777s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/share/ament_index/resource_index/package_run_dependencies/fishbot_description
+[1.791s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/share/ament_index/resource_index/parent_prefix_path/fishbot_description
+[1.805s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/share/fishbot_description/environment/ament_prefix_path.sh
+[1.821s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/share/fishbot_description/environment/ament_prefix_path.dsv
+[1.828s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/share/fishbot_description/environment/path.sh
+[1.843s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/share/fishbot_description/environment/path.dsv
+[1.866s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/share/fishbot_description/local_setup.bash
+[1.880s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/share/fishbot_description/local_setup.sh
+[1.896s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/share/fishbot_description/local_setup.zsh
+[1.907s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/share/fishbot_description/local_setup.dsv
+[2.052s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/share/fishbot_description/package.dsv
+[2.091s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/share/ament_index/resource_index/packages/fishbot_description
+[2.105s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/share/fishbot_description/cmake/fishbot_descriptionConfig.cmake
+[2.135s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/share/fishbot_description/cmake/fishbot_descriptionConfig-version.cmake
+[2.146s] -- Symlinking: /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_description/share/fishbot_description/package.xml
+[2.200s] Invoked command in '/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application:/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/autopatrol_robot:/opt/ros/humble /usr/bin/cmake --install /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_description

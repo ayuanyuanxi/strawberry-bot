@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/nav2_custom_controller/libnav2_custom_controller_plugin.so" "TARGETS" "nav2_custom_controller_plugin" "ARCHIVE_DESTINATION" "lib" "LIBRARY_DESTINATION" "lib" "RUNTIME_DESTINATION" "lib/nav2_custom_controller")

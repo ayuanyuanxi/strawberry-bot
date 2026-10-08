@@ -1,0 +1,1 @@
+/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/autopatrol_interfaces/rosidl_typesupport_introspection_c/autopatrol_interfaces/srv/detail/speach_text__rosidl_typesupport_introspection_c.h

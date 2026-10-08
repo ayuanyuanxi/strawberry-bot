@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_application_cpp/nav2pose" "TARGETS" "nav2pose" "DESTINATION" "lib/fishbot_application_cpp")

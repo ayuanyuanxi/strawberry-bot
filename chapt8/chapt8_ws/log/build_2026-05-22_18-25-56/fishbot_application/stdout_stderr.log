@@ -1,0 +1,22 @@
+running develop
+running egg_info
+creating fishbot_application.egg-info
+writing fishbot_application.egg-info/PKG-INFO
+writing dependency_links to fishbot_application.egg-info/dependency_links.txt
+writing entry points to fishbot_application.egg-info/entry_points.txt
+writing requirements to fishbot_application.egg-info/requires.txt
+writing top-level names to fishbot_application.egg-info/top_level.txt
+writing manifest file 'fishbot_application.egg-info/SOURCES.txt'
+reading manifest file 'fishbot_application.egg-info/SOURCES.txt'
+writing manifest file 'fishbot_application.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application/lib/python3.10/site-packages/fishbot-application.egg-link (link to .)
+Installing init_robot_pose script to /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application/lib/fishbot_application
+
+Installed /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_application
+running symlink_data
+creating /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application/share/ament_index
+creating /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application/share/ament_index/resource_index
+creating /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application/share/ament_index/resource_index/packages
+symbolically linking /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_application/resource/fishbot_application -> /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application/share/ament_index/resource_index/packages
+symbolically linking /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/build/fishbot_application/package.xml -> /home/ayuanyuanxi/chapt8-cc/chapt8/chapt8_ws/install/fishbot_application/share/fishbot_application
